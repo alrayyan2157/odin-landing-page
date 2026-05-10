@@ -4,11 +4,9 @@ A responsive landing page built as part of [The Odin Project](https://www.theodi
 
 ## 🔴 Live Preview
 
-> 🚧 _Add your deployed link here (e.g. GitHub Pages URL)_
 
-<!--
-[View Live →](https://your-username.github.io/your-repo-name)
--->
+[View Live →](https://alrayyan2157.github.io/odin-landing-page/)
+
 
 ## 📌 About the Project
 
